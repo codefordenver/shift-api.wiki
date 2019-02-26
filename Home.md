@@ -2,19 +2,19 @@
 
 ## List of Resources for Shift-API
 
-### Blog Post for Postgres query with GO
+### Blog Post for Postgres Query with GO
 * https://flaviocopes.com/golang-tutorial-rest-api/
 * https://astaxie.gitbooks.io/build-web-application-with-golang/en/05.4.html
 
-### code templates for serverless function
+### Code Templates for Serverless Function
 * https://serverless.com/
 * https://github.com/serverless/serverless-golang
 
-### sequelize.js
+### Sequelize.js
 * http://docs.sequelizejs.com/
 * https://github.com/awslabs/aws-serverless-express
 
-### swagger integration with AWS api gateway + Lambda
+### Swagger Integration with AWS API Gateway + Lambda
 * swagger post, include video: https://swagger.io/blog/api-development/swagger-amazon-api-gateway-and-lambda/
 * An article about building API with Api Gateway + Swagger + Lambda: https://cloudonaut.io/create-a-serverless-restful-api-with-api-gateway-swagger-lambda-and-dynamodb/
 * https://medium.com/dailyjs/how-to-build-a-node-js-api-using-postgres-lambda-and-api-gateway-3211a4570cea
