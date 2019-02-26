@@ -3,7 +3,7 @@
 ## List of Resources for Shift-API
 
 ### Blog Post for Postgres query with GO
-* [https://flaviocopes.com/golang-tutorial-rest-api/]
+* https://flaviocopes.com/golang-tutorial-rest-api/
 * [https://astaxie.gitbooks.io/build-web-application-with-golang/en/05.4.html]
 
 ### code templates for serverless function
