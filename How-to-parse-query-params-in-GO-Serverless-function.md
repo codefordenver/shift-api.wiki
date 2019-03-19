@@ -10,3 +10,5 @@ body := q.Get("Body")
 to := q.Get("To")
 
 ```
+
+[see this for full working example](https://github.com/mmmanyfold/warm-cookies-sms/blob/master/serverless/register/main.go)
